@@ -1,0 +1,11 @@
+project: savantenvs/cpp-rotor
+target: fuzz_stringifier
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_stringifier/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_stringifier
+    libfuzzer: true
+    timeout: 5
